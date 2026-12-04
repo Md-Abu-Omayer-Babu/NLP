@@ -1,0 +1,6 @@
+nltk
+g2p_en
+gTTS
+pyttsx3
+SpeechRecognition
+imageio-ffmpeg
